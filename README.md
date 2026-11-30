@@ -14,6 +14,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0326-power-of-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0367-valid-perfect-square/) | Easy |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0509-fibonacci-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1837-sum-of-digits-in-base-k](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -40,6 +41,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0162-find-peak-element](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
