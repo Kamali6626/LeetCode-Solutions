@@ -18,6 +18,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0509-fibonacci-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1837-sum-of-digits-in-base-k](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Bit Manipulation
