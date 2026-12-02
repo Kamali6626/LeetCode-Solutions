@@ -46,6 +46,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [1929-concatenation-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -85,6 +86,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,4 +107,5 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 <!---LeetCode Topics End-->
