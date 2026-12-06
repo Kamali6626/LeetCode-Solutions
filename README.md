@@ -24,6 +24,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 ## Recursion
@@ -95,6 +96,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0191-number-of-1-bits](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
