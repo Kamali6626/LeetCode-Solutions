@@ -7,14 +7,12 @@ public:
             if(nums[i]>0){
             arr[left]=nums[i];
             left +=2;
+            }else{
+                arr[right]=nums[i];
+                right +=2;
             }
         }
-        for(int i{};i<nums.size();i++){
-            if(nums[i]<0){
-            arr[right]=nums[i];
-            right +=2;
-            }
-        }
+        
         return arr;
     }
 };
