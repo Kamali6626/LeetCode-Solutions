@@ -104,12 +104,14 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+| [0344-reverse-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0344-reverse-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
