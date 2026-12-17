@@ -46,6 +46,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0162-find-peak-element](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -109,6 +110,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+| [0283-move-zeroes](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
