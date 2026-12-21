@@ -19,6 +19,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [1837-sum-of-digits-in-base-k](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
+| [2843-count-symmetric-integers](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2843-count-symmetric-integers/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -165,4 +166,8 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2843-count-symmetric-integers](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2843-count-symmetric-integers/) | Easy |
 <!---LeetCode Topics End-->
