@@ -56,6 +56,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
@@ -134,6 +135,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0389-find-the-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Queue
