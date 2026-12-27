@@ -23,6 +23,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -89,6 +90,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [1929-concatenation-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,6 +144,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [2255-count-prefixes-of-a-given-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
