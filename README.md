@@ -62,6 +62,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [2460-apply-operations-to-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3731-find-missing-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Binary Search
@@ -104,6 +105,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3731-find-missing-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +117,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0977-squares-of-a-sorted-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3731-find-missing-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
