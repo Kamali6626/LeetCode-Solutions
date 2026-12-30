@@ -56,6 +56,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0977-squares-of-a-sorted-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
@@ -104,6 +105,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0389-find-the-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Sorting
@@ -143,6 +145,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | [0389-find-the-difference](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0917-reverse-only-letters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0917-reverse-only-letters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -156,6 +159,7 @@ C++ solutions to LeetCode problems, with problem-solving practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kamali6626/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Quicksort
